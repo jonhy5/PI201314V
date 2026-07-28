@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	<GenerateDocumentationFile>true</GenerateDocumentationFile>
+	<NoWarn>1591</NoWarn>
+	<DefineConstants>JETBRAINS_ANNOTATIONS;CONTRACTS_FULL</DefineConstants>
+	<AssemblyName>Lumo.RabbitMQ</AssemblyName>
+	<RootNamespace>Lumo.RabbitMQ</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AMQPNetLite" Version="2.4.8" />
+    <PackageReference Include="Lumo.Distributed.Serialization" Version="4.1.5" />
+    <PackageReference Include="Lumo.Distributed.Serialization.NewtonSoft" Version="4.1.5" />
+    <PackageReference Include="Lumo.Infra" Version="5.0.1" />
+    <PackageReference Include="Lumo.Logging" Version="3.0.3" />
+    <PackageReference Include="Lumo.Logging.Abstractions" Version="3.0.3" />
+    <PackageReference Include="Microsoft.AspNetCore.Server.IIS" Version="2.2.6" />
+    <PackageReference Include="Polly" Version="8.3.0" />
+    <PackageReference Include="Polly.Contrib.WaitAndRetry" Version="1.1.1" />
+    <PackageReference Include="RabbitMQ.Client" Version="6.8.1" />
+    <PackageReference Include="RestSharp" Version="111.3.1-alpha.0.5" />
+  </ItemGroup>
+
+</Project>
